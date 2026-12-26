@@ -1,2 +1,1 @@
-#test
-![](https://komarev.com/ghpvc/?username-swweetnezcolor-blue)
+![Profile Views](https://komarev.com/ghpvc/?username=swweetnez)
