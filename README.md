@@ -4,7 +4,7 @@
 
 ㅤㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  ㅤㅤ![Profile views](https://komarev.com/ghpvc/?username=swweetnez&color=d00018&label=CAGEDBUNNIES)
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓂃ㅤㅤㅤㅤ꒰ 𝒌aelㅤㅤ♡ㅤㅤ𝒂ny 𝓅ronouns
-<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  freely c+h anytime !!</p>
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  freely c+h anytime !!</p>
 ㅤㅤ
 ㅤㅤ
 ㅤㅤ
