@@ -22,6 +22,4 @@
 <p>ㅤ
  <p>ㅤㅤㅤㅤㅤㅤ⑅ ۫𓈒 ♡ㅤㅤfandoms i am in : bsd, tadc, alien/zombst stage, gacha life, httyd, pjsk, uusmp, mlp, vocaloid<p>
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤcrk, hb, demon slayer, yan sim, ddlc, and more!<p>
-<p>ㅤㅤㅤㅤㅤㅤ꒰ ♡︵ㅤㅤother things i like: astronomy, drawing, gaming, reading, bunnies, animals, etc
-
-<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<p>ㅤㅤㅤㅤㅤㅤ꒰ ♡︵ㅤㅤother things i like: astronomy, drawing, gaming, reading, bunnies, animals, writing
