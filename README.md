@@ -12,7 +12,7 @@
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤnote ; its hard for me to start a convo so peferably i hope u can int first! but please do keep </p>
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤin mind that i am horrible at socializing and usually im unsure what to do in social
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤsituations. i can be awkward or shy at first during first meetings, but i can warm up once
-<p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤi get to know u! <3
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤi get to know u! unfortunately, i am also not very talkative
 
  <p>ㅤㅤㅤㅤㅤㅤㅤㅤ BYI : I make kms jokes and sometimes use slurs.
 <p>ㅤㅤㅤ
