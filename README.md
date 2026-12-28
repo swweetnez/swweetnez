@@ -15,11 +15,8 @@
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤi get to know u! unfortunately, i am also not very talkative
 
  <p>ㅤㅤㅤㅤㅤㅤㅤㅤ BYI : I make kms jokes and sometimes use slurs.
-<p>ㅤㅤㅤ
-<p>ㅤㅤㅤ
-<p>ㅤㅤㅤㅤㅤㅤ <img width="700" height="100" alt="pinterest-seen-this-angel-black-ghost-band-logo-random" src="https://github.com/user-attachments/assets/8e5e5e75-cfdc-4e59-9b05-560b2d9ac96c" />
-<p>ㅤㅤㅤ
 <p>ㅤ
  <p>ㅤㅤㅤㅤㅤㅤ⑅ ۫𓈒 ♡ㅤㅤ⸝⸝fandoms i am in : bsd, tadc, alien/zombst stage, gacha life, httyd, pjsk, uusmp, mlp, vocaloid<p>
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸝ㅤcrk, hb, demon slayer, yan sim, ddlc, and more!ㅤ⸝<p>
 <p>ㅤㅤㅤㅤㅤㅤ꒰ ♡︵ㅤㅤ⸝⸝other things i like: astronomy, drawing, gaming, reading, bunnies, horror, writing
+<p>ㅤㅤㅤㅤㅤㅤ <img width="700" height="100" alt="pinterest-seen-this-angel-black-ghost-band-logo-random" src="https://github.com/user-attachments/assets/8e5e5e75-cfdc-4e59-9b05-560b2d9ac96c" />
