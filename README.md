@@ -7,15 +7,21 @@
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  freely c+h anytime !!</p>
 ㅤㅤ
 ㅤㅤ
-ㅤㅤ
-<p>ㅤㅤㅤㅤㅤㅤfandoms i am in : bsd, tadc, alien/zombst stage, gacha life, httyd, pjsk, uusmp, mlp, vocaloid<p>
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤ   ㅤdont be afraid to int!!! im really friendly ^_^
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤ   ㅤbut please whisper just in case, since i am probably always afk or just offtab in general.
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤnote ; its hard for me to start a convo so peferably i hope u can int first! but please do keep </p>
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤin mind that i am horrible at socializing and usually im unsure what to do in social
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤsituations. i can be awkward or shy at first during first meetings, but i can warm up once
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤ ♡ㅤㅤi get to know u! <3
+
+ <p>ㅤㅤㅤㅤㅤㅤㅤㅤ BYI : I make kms jokes and sometimes use slurs.
+<p>ㅤㅤㅤ
+<p>ㅤㅤㅤ
+<p>ㅤㅤㅤㅤㅤㅤ <img width="700" height="100" alt="pinterest-seen-this-angel-black-ghost-band-logo-random" src="https://github.com/user-attachments/assets/8e5e5e75-cfdc-4e59-9b05-560b2d9ac96c" />
+<p>ㅤㅤㅤ
+<p>ㅤ
+ <p>ㅤㅤㅤㅤㅤㅤ⑅ ۫𓈒 ♡ㅤㅤfandoms i am in : bsd, tadc, alien/zombst stage, gacha life, httyd, pjsk, uusmp, mlp, vocaloid<p>
 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤcrk, hb, demon slayer, yan sim, ddlc, and more!<p>
-<p>ㅤㅤㅤㅤㅤㅤother (interests/hobbies) : astronomy, drawing, gaming, reading, bunnies, animals, etc
+<p>ㅤㅤㅤㅤㅤㅤ꒰ ♡︵ㅤㅤother things i like: astronomy, drawing, gaming, reading, bunnies, animals, etc
 
-
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ <img width="500" height="200" alt="pinterest-creepy-bunnies-niche-animal-pictures-of-rabbits" src="https://github.com/user-attachments/assets/0d33e07c-ad5f-44b6-bede-3fb277adfcf8" />
-
-
-  ㅤ
-    ㅤ
-<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤwip, im lazy
+<p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
